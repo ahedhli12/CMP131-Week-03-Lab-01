@@ -14,14 +14,37 @@ Read [CMP131-Week-03-Lab-01.md](CMP131-Week-03-Lab-01.md) completely before begi
 
 Keep all Python files directly in the repository root. Do not create a `src` folder.
 
-## Student Workflow
+## Getting Started
 
-1. Create your own repository from this starter when the template option is available.
-2. Clone your own repository to your computer.
-3. Open the entire folder in Visual Studio Code.
-4. Complete and test the assignment.
-5. Commit and push your work.
-6. Verify the files on GitHub.
-7. Submit through Blackboard Ultra as directed.
+1. Open the starter repository and select **Use this template → Create a new repository** if the template button is available.
+2. Choose your personal GitHub account, name the repository `LastName-FirstName-CMP131-Week-03-Lab-01`, and set it to **Public**.
+3. Clone your own repository. Open the entire cloned folder in Visual Studio Code.
+4. Read the [lab assignment](CMP131-Week-03-Lab-01.md) and the [AI-use policy](AI-Use-Policy.md). Complete `character_profile.py` in the repository root.
 
-**Do not push your work to the instructor’s starter repository.**
+## Review Your Work
+
+Save and run `character_profile.py` using **Run Python File in Terminal** in VS Code. Read the terminal output from start to finish and use this checklist.
+
+- [ ] The program runs without errors and the file starts with the required comment header.
+- [ ] The profile includes a fictional character’s name, age, role or occupation, and at least three clearly labeled facts or attributes.
+- [ ] The favorite quote has its own section, displays the complete quote in quotation marks, and credits the author or speaker.
+- [ ] The output has a descriptive title, separate section headings, clear labels, blank lines, and decorative separators. Check spelling and punctuation.
+- [ ] `AI-Use-Report.md` is complete. If you used no AI, select **No** and write “No AI tool was used” under **Summary**.
+
+## Submit Your Lab
+
+1. Save `character_profile.py` and `AI-Use-Report.md`. From your cloned repository folder, commit and push them to your GitHub repository.
+
+   ```bash
+   git status
+   git add character_profile.py AI-Use-Report.md
+   git commit -m "Complete Week 3 Lab 1"
+   git push
+   ```
+
+   If Git says the branch has no upstream and your branch is named `main`, run `git push -u origin main`.
+
+2. Open **your own repository** on GitHub. Verify that the latest commit is visible and that both files appear in the repository root. Open each file to confirm it shows your latest work.
+3. Copy the URL of your repository’s main page. Open **Week 3, Lab 1** in Blackboard Ultra and include your public repository URL in your submission. Follow the Blackboard prompt for any additional files. Select **Submit** and confirm that Blackboard shows the submission.
+
+Pushing to GitHub is one part of the process. Complete the submission in Blackboard Ultra as well.
