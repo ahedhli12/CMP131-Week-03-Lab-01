@@ -6,7 +6,7 @@ AI tools, including GitHub Copilot and ChatGPT, may be used as learning assistan
 
 You may use an AI tool to:
 
-- Explain a Java concept in simpler language.
+- Explain a python concept in simpler language.
 - Explain compiler errors and error messages.
 - Provide a small hint or guiding question.
 - Help identify a problem in code you have already written.
