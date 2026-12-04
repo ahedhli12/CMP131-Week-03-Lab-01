@@ -161,38 +161,16 @@ When the program runs, it must:
 
 ## Required Organization
 
-Organize the assignment as follows:
+Keep these files in the repository root:
 
-* `Week-03`
+- `CMP131-Week-03-Lab-01.md`
+- `AI-Use-Policy.md`
+- `AI-Use-Report.md`
+- `character_profile.py`
 
-  * `Lab-01`
+## Review and Submission
 
-    * `CMP131-Week-03-Lab-01.md.docx`
-    * `AI-Use-Report.md`
-    * `src`
-
-      * `character_profile.py`
-
-## Submission Requirements
-
-Submit or push the complete `Lab-01` folder.
-
-The submission must include:
-
-* `character_profile.py`
-* `AI-Use-Report.md`
-
-Before submitting, verify that:
-
-* The correct filename is used.
-* The program runs without errors.
-* The character’s name, age, and occupation are displayed.
-* At least three additional attributes or facts are included.
-* The favorite quote is displayed with quotation marks.
-* The quote’s author or speaker is identified.
-* The output is neat and easy to read.
-* The comment header is complete.
-* The AI-use report is complete.
+Follow the README instructions to [review your work](README.md#review-your-work) and [submit your lab](README.md#submit-your-lab). Complete `AI-Use-Report.md` before committing. Push both `character_profile.py` and `AI-Use-Report.md`, verify the latest files on GitHub, and submit your own public repository link in Blackboard Ultra.
 
 ## Suggested Git Commit Messages
 
@@ -201,42 +179,3 @@ Before submitting, verify that:
 * Add favorite quote section
 * Improve output formatting
 * Complete Week 3 Python lab
-
----
-
-## GitHub Starter Repository
-
-Use the following public starter repository:
-
-[CMP131-Week-03-Lab-01](https://github.com/ahedhli12/CMP131-Week-03-Lab-01)
-
-### Getting Started
-
-1. Open the starter repository using the link above.
-2. If **Use this template** is available, select **Use this template → Create a new repository**.
-3. Choose your personal GitHub account as the owner.
-4. Name your repository `LastName-FirstName-CMP131-Week-03-Lab-01`.
-5. Set your repository to **Public**.
-6. Clone your own newly created repository—not the instructor’s starter repository.
-7. Open the entire cloned folder in Visual Studio Code.
-8. Complete and test every required Python file.
-9. Commit and push your work to GitHub.
-10. Verify that your latest files appear on GitHub.
-11. Complete `AI-Use-Report.md`.
-12. Submit the required work through Blackboard Ultra and include your public repository link when requested.
-
-### Required Repository Files
-
-- `CMP131-Week-03-Lab-01.md`
-- `AI-Use-Policy.md`
-- `AI-Use-Report.md`
-- `character_profile.py`
-
-### Before You Submit
-
-- [ ] All required Python files are in the repository root.
-- [ ] Every required filename is exact.
-- [ ] Each program runs successfully.
-- [ ] Required tests and screenshots are complete.
-- [ ] `AI-Use-Report.md` is complete and accurate.
-- [ ] The latest commit is visible on GitHub.
