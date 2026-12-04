@@ -33,18 +33,4 @@ Save and run `character_profile.py` using **Run Python File in Terminal** in VS 
 
 ## Submit Your Lab
 
-1. Save `character_profile.py` and `AI-Use-Report.md`. From your cloned repository folder, commit and push them to your GitHub repository.
-
-   ```bash
-   git status
-   git add character_profile.py AI-Use-Report.md
-   git commit -m "Complete Week 3 Lab 1"
-   git push
-   ```
-
-   If Git says the branch has no upstream and your branch is named `main`, run `git push -u origin main`.
-
-2. Open **your own repository** on GitHub. Verify that the latest commit is visible and that both files appear in the repository root. Open each file to confirm it shows your latest work.
-3. Copy the URL of your repository’s main page. Open **Week 3, Lab 1** in Blackboard Ultra and include your public repository URL in your submission. Follow the Blackboard prompt for any additional files. Select **Submit** and confirm that Blackboard shows the submission.
-
-Pushing to GitHub is one part of the process. Complete the submission in Blackboard Ultra as well.
+Follow the [GitHub and Blackboard Ultra submission steps at the end of the lab assignment](CMP131-Week-03-Lab-01.md#submit-your-lab).
