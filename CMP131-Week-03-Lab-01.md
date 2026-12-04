@@ -168,9 +168,9 @@ Keep these files in the repository root:
 - `AI-Use-Report.md`
 - `character_profile.py`
 
-## Review and Submission
+## Review Your Work
 
-Follow the README instructions to [review your work](README.md#review-your-work) and [submit your lab](README.md#submit-your-lab). Complete `AI-Use-Report.md` before committing. Push both `character_profile.py` and `AI-Use-Report.md`, verify the latest files on GitHub, and submit your own public repository link in Blackboard Ultra.
+Use the [review checklist in the README](README.md#review-your-work) to check the program output and complete `AI-Use-Report.md` before committing.
 
 ## Suggested Git Commit Messages
 
@@ -179,3 +179,21 @@ Follow the README instructions to [review your work](README.md#review-your-work)
 * Add favorite quote section
 * Improve output formatting
 * Complete Week 3 Python lab
+
+## Submit Your Lab
+
+1. Save `character_profile.py` and `AI-Use-Report.md`. In the VS Code terminal, open the folder you cloned from **the public repository you created in your own GitHub account**. Run `git remote -v` and check that `origin` points to `https://github.com/YOUR-USERNAME/LastName-FirstName-CMP131-Week-03-Lab-01` (the URL may end in `.git` or use SSH). If it points to the instructor’s starter repository, open your own cloned repository before continuing. Then commit and push your files.
+
+   ```bash
+   git status
+   git add character_profile.py AI-Use-Report.md
+   git commit -m "Complete Week 3 Lab 1"
+   git push
+   ```
+
+   If Git says the branch has no upstream and your branch is named `main`, run `git push -u origin main`.
+
+2. Open **your own repository** on GitHub. Verify that the latest commit is visible and that both files appear in the repository root. Open each file to confirm it shows your latest work.
+3. Copy the URL of your repository’s main page. Open **Week 3, Lab 1** in Blackboard Ultra and include your public repository URL in your submission. Follow the Blackboard prompt for any additional files. Select **Submit** and confirm that Blackboard shows the submission.
+
+Your lab is submitted after you submit your public GitHub repository link in Blackboard Ultra.
